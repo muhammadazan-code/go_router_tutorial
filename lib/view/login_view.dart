@@ -12,7 +12,12 @@ class LoginScreen extends StatelessWidget {
       body: Center(
         child: ElevatedButton(
           onPressed: () {
-            context.goNamed(AppRouteName.home);
+            // context.go("/home/Ahmed");
+            context.goNamed(
+              AppRouteName.home,
+              pathParameters: {"name": "Ahmed"},
+              queryParameters: {"name": "Ali", "age": "23", "city": "Karachi"},
+            );
           },
           child: Text("Go to home"),
         ),
