@@ -5,6 +5,8 @@ void main() {
   runApp(const MyApp());
 }
 
+final isLoggedIn = true;
+
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
