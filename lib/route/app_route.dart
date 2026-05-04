@@ -14,9 +14,12 @@ GoRouter appRouter = GoRouter(
       routes: [],
     ),
     GoRoute(
-      path: '/home',
+      path: '/home/:name',
       name: AppRouteName.home,
-      builder: (context, state) => HomeView(),
+      builder: (context, state) => HomeView(
+        name: state.pathParameters["name"]!,
+        query: state.uri.queryParameters,
+      ),
       routes: [
         GoRoute(
           path: AppRouteName.menu,
