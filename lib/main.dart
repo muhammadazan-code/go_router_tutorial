@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router_tutorial/route/app_route.dart';
 
 void main() {
   runApp(const MyApp());
@@ -9,6 +10,9 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp();
+    return MaterialApp.router(
+      theme: ThemeData(appBarTheme: AppBarTheme(backgroundColor: Colors.blue)),
+      routerConfig: appRouter,
+    );
   }
 }
